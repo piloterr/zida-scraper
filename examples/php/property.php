@@ -3,7 +3,7 @@
 // Usage: PILOTERR_API_KEY=your-key php property.php
 
 $params = http_build_query([
-    'query' => 'https://www.4zida.rs/prodaja-stanova/veternicka-rampa-veternik-gradske-lokacije-novi-sad/garsonjera/6af87c587fb87d579f03f9ad',
+    'query' => 'https://www.4zida.rs/prodaja-stanova/karaburma-palilula-opstina-beograd/jednosoban-stan/6b20232e26a5a1bb260cb655',
 ]);
 
 $ch = curl_init('https://api.piloterr.com/v2/zida/property?' . $params);

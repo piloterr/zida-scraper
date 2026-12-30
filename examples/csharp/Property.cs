@@ -10,7 +10,7 @@ using var http = new HttpClient { Timeout = TimeSpan.FromSeconds(120) };
 http.DefaultRequestHeaders.Add("x-api-key", apiKey);
 
 var query =
-    "query=" + Uri.EscapeDataString("https://www.4zida.rs/prodaja-stanova/veternicka-rampa-veternik-gradske-lokacije-novi-sad/garsonjera/6af87c587fb87d579f03f9ad");
+    "query=" + Uri.EscapeDataString("https://www.4zida.rs/prodaja-stanova/karaburma-palilula-opstina-beograd/jednosoban-stan/6b20232e26a5a1bb260cb655");
 
 var response = await http.GetAsync("https://api.piloterr.com/v2/zida/property?" + query);
 var body = await response.Content.ReadAsStringAsync();
